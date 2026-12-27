@@ -1,0 +1,9 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Unused raw unsplit transformation diptychs (cropped -before/-after pairs are used instead)
+assets/transform-1.jpg
+assets/transform-2.jpg
+assets/transform-3.jpg
